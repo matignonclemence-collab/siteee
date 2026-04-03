@@ -1,0 +1,15 @@
+.btn-blue {
+  background-color: #1EDD88; 
+  padding: 16px 36px;        
+  border-radius: 4px;        
+  color: white;              
+  font-weight: bold;         
+  text-decoration: none;     
+  transition: background 0.3s ease; 
+  display: inline-block;     
+}
+
+.btn-blue:hover {
+  background-color: #1BC87A; /
+  color: white;
+}
